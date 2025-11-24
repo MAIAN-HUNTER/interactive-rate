@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="src/main.css">
+  <link rel="stylesheet" href="src/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Interactive rating component</title>
+
+</head>
+<body>
+  <main class="container">
+    <div class="content">
+      <img class="icon-star" src="/images/icon-star.svg" alt="icon-star">
+ 
+      <h1 class="tittle">How did we do?</h1>
+  
+      <p class="paragraph">
+      Please let us know how we did with your support request. All feedback is appreciated 
+      to help us improve our offering!
+      </p>
+    
+    <ul class="rating">
+    <li><button class="btn">1</button></li>
+    <li><button class="btn">2</button></li>
+    <li><button class="btn">3</button></li>
+    <li><button class="btn">4</button></li>
+    <li><button class="btn">5</button></li>
+    </ul>
+
+  <button class="btn-submit" id="rate" type="submit">
+  <h2>S u b m i t</h2>
+  </button>
+  </div>
+
+  <div class="submited hide">
+    <div class="submited-content">
+      <img class="illustration-thank-you" src="/images/illustration-thank-you.svg" alt="illustration-thank-you">
+      <p class="selected-rating">You selected
+        <span id="rating"></span>
+         out of 5 </p>
+      <h2>Thank you!</h2> 
+    </div>
+
+  <p class="appreciate">We appreciate you taking the time to give a rating. If you ever need more support, 
+    don’t hesitate to get in touch!</p>
+  
+    </div>
+ </main>
+<script src="./index.js"></script>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/MAIAN-HUNTER">MAIAN-HUNTER</a>.
+  </div>
+</body>
+</html>

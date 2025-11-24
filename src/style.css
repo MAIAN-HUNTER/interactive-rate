@@ -1,0 +1,136 @@
+.container{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.content{
+    display: grid;
+    background-color: var(--Grey-900);
+    max-width: 400px;
+    border-radius: 20px;
+    gap: 10px;
+}
+
+.icon-star{
+    background-color: var(--Grey-950);
+    padding: 1rem;
+    border-radius: 50%;
+    margin: 2rem;
+}
+
+h1, p{
+    margin: 0rem 1.5rem 0rem 2rem;
+}
+
+.tittle{
+    color: var(--White);
+}
+
+.paragraph{
+    color: var(--Grey-500);
+}
+
+
+.rating{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    margin: 1.5rem;
+    padding: 0;
+}
+
+.btn{
+    border: none;
+    margin: 0rem;
+    padding: 1rem 1.5rem;
+    border-radius: 60%;
+    background-color: var(--Grey-950);
+    color: var(--White);
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: var(--Orange-500);
+    transition: 0.3s;
+    color: var(--Grey-950);
+    }
+
+.btn:focus{
+    background-color: var(--Grey-500);
+}
+
+
+.btn-submit{
+    background-color: var(--Orange-500);
+    color: var(--Grey-950);
+    border: none;
+    border-radius: 24px;
+    padding: 0.8rem;
+    margin: 1.5rem;
+    cursor: pointer;
+}
+
+.btn-submit:hover{
+    background-color: var(--White);
+    transition: 0.3s;
+}
+
+.submited {
+    display: grid;
+    background-color: var(--Grey-900);
+    width: 400px;
+    border-radius: 20px;
+    gap: 10px;
+    text-align: center;
+    padding-bottom: 1.5rem;
+}
+
+.hide{
+    display: none;
+}
+
+.illustration-thank-you{
+    margin-top: 2rem;
+    justify-self: center;
+}
+
+.selected-rating{
+    background-color: var(--Grey-950);
+    color: var(--Orange-500);
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    margin: 1.5rem;
+    
+}
+
+.submited-content{
+    padding: 0px;
+    color: var(--White);
+}
+
+.submited-content h2{
+    margin-top: 1rem;
+}
+
+.appreciate{
+    color: var(--Grey-500);
+    margin:0.5rem 1.8rem 1.8rem 1.8rem;
+}
+
+@media (max-width: 600px){
+
+    .container{
+        margin-left: auto;
+        margin-right: auto;
+        width: 100%;
+    }
+
+ 
+.attribution{
+    white-space: nowrap;
+    margin-left: auto;
+}
+}
